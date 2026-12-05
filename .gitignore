@@ -1,0 +1,12 @@
+*.zip
+*/webp/
+__pycache__/
+*.pyc
+*.log
+*.pid
+convert_*.py
+build_*.py
+finalize.py
+run_remaining.sh
+make_zips.sh
+site-urls.txt
